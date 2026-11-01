@@ -1,0 +1,12 @@
+dist/
+bin/
+obj/
+node_modules/
+.env*
+.idea/
+.vscode/
+.codex/
+.agents/
+.DS_Store
+Thumbs.db
+Desktop.ini
