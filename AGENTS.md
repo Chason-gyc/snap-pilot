@@ -3,7 +3,7 @@
 ## 范围与结构
 
 - Snap Pilot 是 Windows 本地截图工具，首版实现快捷键唤起、框选、复制、保存 PNG 和取消。
-- `src/` 存放 C# Windows Forms 源码，`scripts/` 存放构建和验证脚本，`dist/` 存放本机构建产物。
+- `src/` 存放 C# Windows Forms 源码，`assets/` 存放应用图标等静态资源，`scripts/` 存放构建和验证脚本，`dist/` 存放本机构建产物。
 - 使用系统已有的 .NET 能力，不引入第三方依赖。
 - 不实现 OCR、长截图、录屏、云同步。
 

@@ -4,7 +4,7 @@ Windows 本地截图小工具。使用 C#、Windows Forms 和系统自带的 .NE
 
 ## 启动与使用
 
-双击 `dist/SnapPilot.exe` 启动，程序运行期间可使用全局快捷键 **Ctrl + Alt + A**。
+双击 `dist/SnapPilot.exe` 启动，也可右键 `dist/SnapPilot.exe` 创建桌面快捷方式或固定到任务栏（程序已内嵌 `assets/SnapPilot.ico` 多尺寸图标）。程序运行期间可使用全局快捷键 **Ctrl + Alt + A**。
 
 1. 点击「开始截图」或按快捷键，屏幕冻结并进入框选。
 2. 按住鼠标左键拖动，松开后显示标注工具栏；再次拖动可重新框选。
@@ -29,7 +29,7 @@ Windows 本地截图小工具。使用 C#、Windows Forms 和系统自带的 .NE
 
 ```powershell
 New-Item -ItemType Directory -Force -Path dist | Out-Null
-& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /out:dist\SnapPilot.exe .\src\Program.cs
+& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 /win32icon:assets\SnapPilot.ico /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /out:dist\SnapPilot.exe .\src\Program.cs
 & .\dist\SnapPilot.exe --self-test | Out-Host
 ```
 
